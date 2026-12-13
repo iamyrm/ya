@@ -204,6 +204,15 @@ const projectsData = [
     // description: "",
   },
   {
+    name: "Tools Trends Scrolling Animation",
+    url: "https://iamyrm.github.io/tools-trends/",
+    images: ["./assets/images/projects/tools-trends.png"],
+    thumbnail: "./assets/images/projects/tools-trends.png",
+    category: "Personal",
+    categories: ["ai", "tools"],
+    // description: "",
+  },
+  {
     name: "WordPress .gitignore",
     url: "https://iamyrm.github.io/wp-gitignore/",
     images: ["./assets/images/projects/wpignore.png"],
